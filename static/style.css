@@ -1,0 +1,21 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #fb4670, #ff4b2b);
+    text-align: center;
+    color: white;
+}
+
+.box, .form-box {
+    margin-top: 100px;
+    padding: 30px;
+}
+
+a, button {
+    background: white;
+    color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
